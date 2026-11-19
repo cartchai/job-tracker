@@ -740,7 +740,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       overflow: hidden;
       opacity: 0;
       pointer-events: none;
-      /* Animation vs. first tap, settled (Matt, 8.1.17): growing the
+      /* Animation vs. first tap, settled (8.1.17): growing the
          height from 0 moved and clipped the buttons, so a tap right
          after opening landed elsewhere. Height now snaps to full
          instantly — buttons are at their final spot from frame one —
@@ -757,7 +757,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       transform: translateY(0);
     }
     
-    /* Bonus items are icons only (Matt, 8.1.1: the names took up too
+    /* Bonus items are icons only (8.1.1: the names took up too
        much room) — the BETA badge floats over the icon, main-dock style. */
     .bonus-dock .icon-wrap { order: 1; }
     .bonus-dock .tab-item { opacity: 0; transform: scale(0.92); transition: opacity 0.20s ease, transform 0.20s ease-out, color 0.3s; padding-top: 22px; padding-bottom: 22px; }
@@ -4991,9 +4991,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
     /* --- CHECKLIST: timesheet vs placement sheet, for the shown pay period --- */
     // CHECKLIST ONLY — this night rule is NOT used anywhere else (the Log
     // Sheet, Calendar and Reminders keep their own dates): a shift starting
-    // midnight–8am counts as the previous day, because Matt is usually
+    // midnight–8am counts as the previous day, because the user is usually
     // scheduled at night. It is a default, not a hard rule — "unless
-    // otherwise specified" means Matt can say otherwise for a shift, and
+    // otherwise specified" means the user can say otherwise for a shift, and
     // the checklist never changes a log; it only flags things for him.
     function checklistAttributionDate(l) {
       if (!l || !l.isoDate) return null;
@@ -6415,7 +6415,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
     /* --- TAKE OFF (8.1.41) --- */
     // A took-off shift stays a scheduled shift on the sheet, but it is
-    // not a shift Matt worked: Calendar/Reminders/Checklist/Log show it
+    // not a shift worked: Calendar/Reminders/Checklist/Log show it
     // as "took off", never as missing, and it never becomes a log.
     function tookOffNorm(x) { return String(x || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
     function tookOffEntry(iso, person) {
@@ -8466,7 +8466,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
       // Cell mates: for each repeated name, the words that share its cells.
       // Kelly almost always sits with Ken (Forest/Bayfield/Seaforth);
       // Keely sits with Tracey/Keith/Rebekah/Steph L (Church/George/
-      // London Sun) or Matt/David (CT). That context breaks ties a
+      // London Sun) or David (CT). That context breaks ties a
       // spelling alone cannot: a garbled word 1 edit from both names
       // belongs to whichever name its cell-mates usually sit with.
       const cellWordsByKey = {};
@@ -10752,8 +10752,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
               const nw = { t: t, c: c, x0: left + w.bbox.x0 / 2, y0: w.bbox.y0 / 2, x1: left + w.bbox.x1 / 2, y1: w.bbox.y1 / 2 };
               // Dedupe by identity, NOT by proximity alone: names in a
               // cell are stacked ~25px apart, so a proximity-only rule
-              // drops the very word it is meant to rescue (Matt 25px below
-              // David, Sid 25px above Matt). Skip only the same word at
+              // drops the very word it is meant to rescue (a name 25px below
+              // David, Sid 25px above it). Skip only the same word at
               // the same spot, or a near-identical word overlapping it.
               let dup = false, repIdx = -1;
               for (let ei = 0; ei < words.length; ei++) {

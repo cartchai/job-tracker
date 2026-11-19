@@ -1,6 +1,6 @@
 # Job Tracker
 
-Matt's shift clock-in and timesheet app. An Android WebView wrapper around a
+Shift clock-in and timesheet app. An Android WebView wrapper around a
 single-file offline web app — the whole app is one HTML file
 (`app/src/main/assets/www/index.html`, also kept at `Job_Tracker.html` in the
 deliverables folder). Everything runs on-device: shifts, placement-sheet
