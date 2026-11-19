@@ -4994,7 +4994,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     // midnight–8am counts as the previous day, because the user is usually
     // scheduled at night. It is a default, not a hard rule — "unless
     // otherwise specified" means the user can say otherwise for a shift, and
-    // the checklist never changes a log; it only flags things for him.
+    // the checklist never changes a log; it only flags things for the user.
     function checklistAttributionDate(l) {
       if (!l || !l.isoDate) return null;
       var h = parseInt(String(l.timeIn24 || '').slice(0, 2), 10);
